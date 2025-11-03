@@ -1,10 +1,12 @@
-import React, { memo } from 'react';
+import React, {memo} from 'react';
+import HomeWrapper from "@/views/home/style.js";
+import HomeBanner from "@/views/home/c-cpns/home-banner/index.jsx";
 
 const Home = memo(() => {
     return (
-        <div>
-            <h1>Home pages</h1>
-        </div>
+        <HomeWrapper>
+            <HomeBanner/>
+        </HomeWrapper>
     );
 });
 
