@@ -1,4 +1,4 @@
 // HTTP接口
-export const REQUEST_API_URL = "BASE_API"
+export const REQUEST_API_URL = "http://codercba.com:1888/airbnb/api"
 // 超时时间
 export const DEFAULT_TIME_OUT = 5000

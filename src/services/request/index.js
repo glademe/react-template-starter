@@ -3,10 +3,10 @@ import {REQUEST_API_URL, DEFAULT_TIME_OUT} from "./constants.js";
 
 
 class AxiosRequest {
-    constructor(baseUrl, timeout = 5000) {
+    constructor(baseURL, timeout = 5000) {
         this.instance = axios.create(
             {
-                baseUrl,
+                baseURL,
                 timeout
             }
         )
